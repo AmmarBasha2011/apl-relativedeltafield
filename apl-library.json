@@ -1,0 +1,20 @@
+{
+  "name": "relativedeltafield",
+  "package": "django-relativedelta",
+  "version": "1.0.0",
+  "title": "مكتبة relativedeltafield للغة APL",
+  "description": "مكتبة relativedeltafield للغة APL. كلمات عربية للغة APL تلف حزمة relativedeltafield.",
+  "entry": "relativedeltafield_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "django-relativedelta"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "relativedeltafield"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-relativedeltafield"
+}
