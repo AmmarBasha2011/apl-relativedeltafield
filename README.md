@@ -1,3 +1,5 @@
+Last updated: 2026-12-13
+
 # مكتبة relativedeltafield للغة APL
 
 مكتبة relativedeltafield للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `relativedeltafield`.
